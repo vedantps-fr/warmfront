@@ -4,6 +4,16 @@
 
 Built for **Dev Winter of Creativity 2026** by **Vedant** (solo).
 
+## Screenshots
+
+| Overview | Intake and on-device model |
+| --- | --- |
+| ![Overview](./docs/screenshots/01-overview.png) | ![Intake](./docs/screenshots/02-intake-on-device-model.png) |
+
+| Allocation plan | Ledger and spend |
+| --- | --- |
+| ![Allocation](./docs/screenshots/04-allocation-plan.png) | ![Ledger](./docs/screenshots/05-ledger-and-spend.png) |
+
 ## The problem
 
 Small mutual-aid funds — a mosque collection, a tenant group, a neighborhood pot — collect winter requests in messages and spreadsheets. The same story gets retold three times, the loudest request wins, and nobody can explain afterwards why one household got help and another did not. Existing case-management tools are heavy, cloud-based, and ask for personal data that a volunteer should never have to hold.
