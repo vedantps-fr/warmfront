@@ -4,6 +4,8 @@
 
 Built for **Dev Winter of Creativity 2026** by **Vedant** (solo).
 
+**Live demo:** https://vedantps-fr.github.io/warmfront/
+
 ## Screenshots
 
 | Overview | Intake and on-device model |
